@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Omkar 👋
 
-<!--
-**omkarnaralkar/OmkarNaralkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA graduate and aspiring Data Analyst from Pune.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+SQL | Python | Excel | Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 About me
+- Training in Data Analytics and Data Science at Ethan's Tech
+- Working on an AI Chatbot project
+- Looking for Data Analyst opportunities
+
+## 📫 Connect with me
+[LinkedIn]https://www.linkedin.com/in/omkar-naralkar-ba02b9425?utm_source=share_via&utm_content=profile&utm_medium=member_android
